@@ -1,0 +1,795 @@
+2025-02-04T13:51:24.991Z [ERROR]: Error in POST /v1/api/product: Class constructor ObjectId cannot be invoked without 'new' 
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at findByUserId (D:\ontap\tips_javascript\src\services\keyToken.service.js:41:58)
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:81:28
+    at D:\ontap\tips_javascript\src\helpers\asyncHandler.js:3:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:175:3)
+    at router (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:47:12)
+2025-02-04T13:54:05.842Z [ERROR]: Error in POST /v1/api/product: Class constructor ObjectId cannot be invoked without 'new' 
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at findByUserId (D:\ontap\tips_javascript\src\services\keyToken.service.js:41:59)
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:81:28
+    at D:\ontap\tips_javascript\src\helpers\asyncHandler.js:3:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:175:3)
+    at router (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:47:12)
+2025-02-04T14:38:45.625Z [ERROR]: Error in POST /v1/api/product: Product validation failed: product_quantity: Path `product_quantity` is required., product_type: `Electronic` is not a valid enum value for path `product_type`. 
+ValidationError: Product validation failed: product_quantity: Path `product_quantity` is required., product_type: `Electronic` is not a valid enum value for path `product_type`.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-04T14:39:09.200Z [ERROR]: Error in POST /v1/api/product: Product validation failed: product_type: `Electronic` is not a valid enum value for path `product_type`. 
+ValidationError: Product validation failed: product_type: `Electronic` is not a valid enum value for path `product_type`.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-04T14:41:31.342Z [ERROR]: Error in POST /v1/api/product: Product validation failed: product_quantity: Path `product_quantity` is required. 
+ValidationError: Product validation failed: product_quantity: Path `product_quantity` is required.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-04T15:40:28.398Z [ERROR]: Error in POST /v1/api/product: Invalid product type 
+Error: Invalid product type
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T15:42:25.510Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T16:04:41.624Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T16:07:11.338Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T21:20:21.301Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T21:20:38.218Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T21:20:43.408Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furnitures 
+Error: Invalid product type Furnitures
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T21:20:49.064Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-04T21:25:50.495Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T09:02:38.955Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T09:23:51.581Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T09:48:26.647Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T10:13:27.193Z [ERROR]: Error in POST /v1/api/product: Furniture validation failed: brand: Path `brand` is required. 
+ValidationError: Furniture validation failed: brand: Path `brand` is required.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-05T10:16:55.129Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T10:17:31.546Z [ERROR]: Error in POST /v1/api/product: Furniture validation failed: brand: Path `brand` is required. 
+ValidationError: Furniture validation failed: brand: Path `brand` is required.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-05T10:21:02.711Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T10:22:26.300Z [ERROR]: Error in POST /v1/api/product: Product validation failed: product_type: `furniture` is not a valid enum value for path `product_type`. 
+ValidationError: Product validation failed: product_type: `furniture` is not a valid enum value for path `product_type`.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-05T10:22:40.538Z [ERROR]: Error in POST /v1/api/product: Invalid product type Furniture 
+Error: Invalid product type Furniture
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T10:25:44.147Z [ERROR]: Error in POST /v1/api/product: Invalid product type Clothing 
+Error: Invalid product type Clothing
+    at ProductFactory.createProduct (D:\ontap\tips_javascript\src\services\product.service.xxx.js:42:34)
+    at createProduct (D:\ontap\tips_javascript\src\controllers\product.controller.js:20:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T10:27:11.044Z [ERROR]: Error in POST /v1/api/product: Product validation failed: product_type: `Clothing` is not a valid enum value for path `product_type`. 
+ValidationError: Product validation failed: product_type: `Clothing` is not a valid enum value for path `product_type`.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-05T15:27:06.801Z [ERROR]: Error in POST /v1/api/product/drafts/all: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-05T15:28:27.418Z [ERROR]: Error in POST /v1/api/product/drafts/all: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-05T15:28:45.837Z [ERROR]: Error in POST /v1/api/product/drafts/all: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-05T15:32:18.309Z [ERROR]: Error in POST /v1/api/product/drafts/all: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-05T15:32:27.654Z [ERROR]: Error in POST /v1/api/product/drafts/all: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-05T15:56:30.653Z [ERROR]: Error in GET /v1/api/product/drafts/all: logger is not defined 
+ReferenceError: logger is not defined
+    at ProductFactory.findAllDraftsForShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:62:9)
+    at getAllDraftsForShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:37:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-05T16:01:35.379Z [ERROR]: Error in GET /v1/api/product/drafts/all: logger is not defined 
+ReferenceError: logger is not defined
+    at getAllDraftsForShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:35:9)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:104:16
+2025-02-05T16:07:56.527Z [ERROR]: Error in POST /v1/api/shop/login: userId is not defined 
+ReferenceError: userId is not defined
+    at AccessService.login (D:\ontap\tips_javascript\src\services\access.service.js:113:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\ontap\tips_javascript\src\controllers\access.controller.js:33:23)
+2025-02-05T16:08:41.507Z [ERROR]: Error in POST /v1/api/shop/login: userId is not defined 
+ReferenceError: userId is not defined
+    at AccessService.login (D:\ontap\tips_javascript\src\services\access.service.js:113:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\ontap\tips_javascript\src\controllers\access.controller.js:33:23)
+2025-02-05T16:09:38.090Z [ERROR]: Error in POST /v1/api/shop/login: userId is not defined 
+ReferenceError: userId is not defined
+    at AccessService.login (D:\ontap\tips_javascript\src\services\access.service.js:113:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async login (D:\ontap\tips_javascript\src\controllers\access.controller.js:33:23)
+2025-02-05T16:12:08.865Z [ERROR]: Error in GET /v1/api/product/drafts/all: invalid signature 
+JsonWebTokenError: invalid signature
+    at D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:171:19
+    at getSecret (D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:101:10)
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:100:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-05T16:13:40.759Z [ERROR]: Error in GET /v1/api/product/drafts/all: invalid signature 
+JsonWebTokenError: invalid signature
+    at D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:171:19
+    at getSecret (D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:97:14)
+    at module.exports [as verify] (D:\ontap\tips_javascript\node_modules\jsonwebtoken\verify.js:101:10)
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:100:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-07T17:07:24.645Z [ERROR]: Error in GET /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-07T17:08:08.774Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: product_shop is not defined 
+ReferenceError: product_shop is not defined
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:42)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:50:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:11:31.318Z [ERROR]: Error in POST /v1/api/product/unpublish/?id=67a4563fa34b6eec58dbc15b: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-07T17:12:31.042Z [ERROR]: Error in POST /v1/api/product/unpublish/?product_shop=67a4563fa34b6eec58dbc15b: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-07T17:13:16.624Z [ERROR]: Error in POST /v1/api/product/unpublish/?product_shop=67a4563fa34b6eec58dbc15b: Not Found 
+Error: Not Found
+    at D:\ontap\tips_javascript\src\app.js:32:19
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at Immediate.next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Immediate._onImmediate (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:646:15)
+    at process.processImmediate (node:internal/timers:493:21)
+2025-02-07T17:14:40.549Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: product_shop is not defined 
+ReferenceError: product_shop is not defined
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:42)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:50:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:15:24.151Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: product_shop is not defined 
+ReferenceError: product_shop is not defined
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:42)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:18:42.184Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: logger is not defined 
+ReferenceError: logger is not defined
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:104:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-07T17:19:44.191Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: product_shop is not defined 
+ReferenceError: product_shop is not defined
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:42)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:22:00.096Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: product_shop is not defined 
+ReferenceError: product_shop is not defined
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:42)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:25:17.299Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: Argument passed in does not match the accepted types 
+BSONError: Argument passed in does not match the accepted types
+    at new ObjectId (D:\ontap\tips_javascript\node_modules\bson\lib\bson.cjs:2521:19)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:23)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+2025-02-07T17:27:31.817Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: Argument passed in does not match the accepted types 
+BSONError: Argument passed in does not match the accepted types
+    at new ObjectId (D:\ontap\tips_javascript\node_modules\bson\lib\bson.cjs:2521:19)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:23)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+2025-02-07T17:27:35.947Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: Argument passed in does not match the accepted types 
+BSONError: Argument passed in does not match the accepted types
+    at new ObjectId (D:\ontap\tips_javascript\node_modules\bson\lib\bson.cjs:2521:19)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:48:23)
+    at ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:22)
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+2025-02-07T17:28:33.121Z [ERROR]: Error in POST /v1/api/product/unpublish/67a4563fa34b6eec58dbc15b: foundShop.update is not a function 
+TypeError: foundShop.update is not a function
+    at unPublishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:54:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ProductFactory.unPublishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:94:16)
+    at async unPublishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:51:23)
+2025-02-07T17:33:03.496Z [ERROR]: Error in POST /v1/api/product/publish/67a4563fa34b6eec58dbc15b: Types is not defined 
+ReferenceError: Types is not defined
+    at publishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:37:27)
+    at ProductFactory.publishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:91:22)
+    at publishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:41:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+2025-02-07T17:34:07.415Z [ERROR]: Error in POST /v1/api/product/publish/67a4563fa34b6eec58dbc15b: foundShop.update is not a function 
+TypeError: foundShop.update is not a function
+    at publishProductByShop (D:\ontap\tips_javascript\src\models\repositories\product.repo.js:43:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ProductFactory.publishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:91:16)
+    at async publishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:41:23)
+2025-02-20T15:50:03.957Z [ERROR]: Error in POST /v1/api/shop/signup: Error: Shop already registered 
+Error: Error: Shop already registered
+    at AccessService.signUp (D:\ontap\tips_javascript\src\services\access.service.js:127:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async signUp (D:\ontap\tips_javascript\src\controllers\access.controller.js:49:23)
+2025-02-20T16:00:26.513Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:26:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:01:03.508Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:26:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:01:06.437Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:26:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:05:23.908Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:26:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:14:44.886Z [ERROR]: Error in POST /v1/api/discount: logger is not defined 
+ReferenceError: logger is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:25:9)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:16:15.092Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:28:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:18:40.705Z [ERROR]: Error in POST /v1/api/discount: Cannot read properties of undefined (reading 'findOne') 
+TypeError: Cannot read properties of undefined (reading 'findOne')
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:28:46)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:31:05.933Z [ERROR]: Error in POST /v1/api/discount: converToOjectIdMongodb is not a function 
+TypeError: converToOjectIdMongodb is not a function
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:30:30)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:34:16.167Z [ERROR]: Error in POST /v1/api/discount: convertToOjectIdMongodb is not a function 
+TypeError: convertToOjectIdMongodb is not a function
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:30:30)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:35:04.040Z [ERROR]: Error in POST /v1/api/discount: convertToOjectIdMongodb is not a function 
+TypeError: convertToOjectIdMongodb is not a function
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:30:30)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T16:39:21.181Z [ERROR]: Error in POST /v1/api/discount: Types is not defined 
+ReferenceError: Types is not defined
+    at convertToObjectIdMongodb (D:\ontap\tips_javascript\src\utils\index.js:4:46)
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:30:30)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+2025-02-20T16:40:20.301Z [ERROR]: Error in POST /v1/api/discount: Class constructor ObjectId cannot be invoked without 'new' 
+TypeError: Class constructor ObjectId cannot be invoked without 'new'
+    at convertToObjectIdMongodb (D:\ontap\tips_javascript\src\utils\index.js:4:55)
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:30:30)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+2025-02-20T16:41:21.693Z [ERROR]: Error in POST /v1/api/discount: uses_count is not defined 
+ReferenceError: uses_count is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:46:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:23)
+2025-02-20T17:00:41.830Z [ERROR]: Error in POST /v1/api/discount: start_date is not defined 
+ReferenceError: start_date is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:37:22)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T17:02:42.277Z [ERROR]: Error in POST /v1/api/discount: start_date is not defined 
+ReferenceError: start_date is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:37:22)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T17:02:44.673Z [ERROR]: Error in POST /v1/api/discount: start_date is not defined 
+ReferenceError: start_date is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:37:22)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T17:03:46.284Z [ERROR]: Error in POST /v1/api/discount: start_date is not defined 
+ReferenceError: start_date is not defined
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:37:22)
+    at createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+2025-02-20T17:04:42.186Z [ERROR]: Error in POST /v1/api/discount: Discount validation failed: discount_max_uses: Path `discount_max_uses` is required., discount_max_uses_per_user: Path `discount_max_uses_per_user` is required. 
+ValidationError: Discount validation failed: discount_max_uses: Path `discount_max_uses` is required., discount_max_uses_per_user: Path `discount_max_uses_per_user` is required.
+    at Document.invalidate (D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3334:32)
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\document.js:3095:17
+    at D:\ontap\tips_javascript\node_modules\mongoose\lib\schemaType.js:1407:9
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+2025-02-20T17:13:33.623Z [ERROR]: Error in GET /v1/api/discount?shopId=67b74f27d58d7ca2de4834fe&limit=50&page=1: Invalid Request 
+Error: Invalid Request
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:81:24
+    at D:\ontap\tips_javascript\src\helpers\asyncHandler.js:3:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at trim_prefix (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:328:13)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:286:9
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:280:10)
+    at Function.handle (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:175:3)
+    at router (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:47:12)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+2025-02-20T17:14:52.710Z [ERROR]: Error in GET /v1/api/discount?shopId=67b74f27d58d7ca2de4834fe&limit=50&page=1: product is not defined 
+ReferenceError: product is not defined
+    at findAllDiscountCodesUnSelect (D:\ontap\tips_javascript\src\models\repositories\disocunt.repo.js:9:23)
+    at DiscountService.getAllDiscountCodesByShop (D:\ontap\tips_javascript\src\services\discount.service.js:113:33)
+    at getAllDiscountCodes (D:\ontap\tips_javascript\src\controllers\discount.controller.js:19:45)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:346:12)
+2025-02-20T17:19:08.397Z [ERROR]: Error in POST /v1/api/discount: Discount code already exists! 
+Error: Discount code already exists!
+    at DiscountService.createDiscountCode (D:\ontap\tips_javascript\src\services\discount.service.js:47:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createDiscountCode (D:\ontap\tips_javascript\src\controllers\discount.controller.js:10:23)
+2025-02-21T15:40:49.783Z [ERROR]: Error in POST /v1/api/product/publish/67a0dfde0debdcf12a3737a1: Invalid UserId 
+Error: Invalid UserId
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:103:49
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-21T15:42:20.083Z [ERROR]: Error in POST /v1/api/product/publish/67a0dfde0debdcf12a3737a1: Invalid UserId 
+Error: Invalid UserId
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:103:49
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-21T15:42:24.493Z [ERROR]: Error in POST /v1/api/product/publish/67a0dfde0debdcf12a3737a1: Invalid UserId 
+Error: Invalid UserId
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:103:49
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-21T15:57:07.521Z [ERROR]: Error in POST /v1/api/product/publish/67a0dfde0debdcf12a3737a1: Invalid UserId 
+Error: Invalid UserId
+    at D:\ontap\tips_javascript\src\auth\authUtils.js:103:49
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-02-21T16:12:57.960Z [ERROR]: Error in POST /v1/api/product/publish/67a4563fa34b6eec58dbc15b: loogger is not defined 
+ReferenceError: loogger is not defined
+    at ProductFactory.publishProductByShop (D:\ontap\tips_javascript\src\services\product.service.xxx.js:91:9)
+    at publishProductByShop (D:\ontap\tips_javascript\src\controllers\product.controller.js:41:46)
+    at D:\ontap\tips_javascript\src\auth\checkAuth.js:35:9
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at next (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (D:\ontap\tips_javascript\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (D:\ontap\tips_javascript\node_modules\express\lib\router\layer.js:95:5)
+    at D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:284:15
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:365:14)
+    at param (D:\ontap\tips_javascript\node_modules\express\lib\router\index.js:376:14)
+2025-02-21T18:07:07.464Z [ERROR]: Error in POST /v1/api/discount/amount: Discount code not exises! 
+Error: Discount code not exises!
+    at DiscountService.getDiscountAmount (D:\ontap\tips_javascript\src\services\discount.service.js:135:35)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getDiscountAmount (D:\ontap\tips_javascript\src\controllers\discount.controller.js:28:23)

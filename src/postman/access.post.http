@@ -1,0 +1,16 @@
+@url_dev = http://localhost:5000/v1/api/
+################# 
+POST {{url_dev}}/shop/signup
+Content-Type: application/json
+x-api-key: 7048bc8dd3bd1bf6b1584741a1b6e72cf9cbce86010a7e6f91db14b9c82f6c35b898a0f6099b5d6bf14693d3a85a3b086856eb18c35f9aadd70195880f6adb79
+
+{
+    "name": "Shop Tips",
+    "email": "shoptips@gmail.com",
+    "password": "shoptips"
+}
+#################
+
+
+
+

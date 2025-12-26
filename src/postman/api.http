@@ -1,0 +1,15 @@
+@url_dev = http://localhost:3056/v1/api
+################# 
+POST {{url_dev}}/shop/signup
+Content-Type: application/json
+
+{
+    "name": "Shop Tips",
+    "email": "shoptips@gmail.com",
+    "password": "shoptips"
+}
+#################
+GET {{url_dev}}
+
+
+
